@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="header">
+  <h1>{{ .Title }}</h1>
+</div>
+
+{{ .Content }}
+
+{{ $entries := sort (hugo.Data.chronicle.entries | default slice) "date" "desc" }}
+{{ with $entries }}
+<ul class="all-posts chronicle">
+  {{ range . }}
+  <li>
+    <div class="date">Week of {{ (time.AsTime .date).Format "January 2, 2006" }}</div>
+    {{ $posts := .thread | default slice }}
+    {{ with .text }}{{ $posts = $posts | append . }}{{ end }}
+    {{ range $posts }}
+    <blockquote class="chronicle-post" style="white-space: pre-line">{{ . }}</blockquote>
+    {{ end }}
+    {{ with .url }}<a href="{{ . }}">{{ if gt (len $posts) 1 }}View thread on X{{ else }}View on X{{ end }}</a>{{ end }}
+  </li>
+  {{ end }}
+</ul>
+{{ else }}
+<p><em>The first one lands Friday, December 11, 2026.</em></p>
+{{ end }}
+{{ end }}

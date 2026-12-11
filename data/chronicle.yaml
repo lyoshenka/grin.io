@@ -1,0 +1,65 @@
+# Weekly chronicle entries for https://grin.io/chronicle/
+#
+# To add a week, append an item under "entries:" below (order doesn't matter;
+# the page sorts by date, newest first). Each entry has:
+#   date:  YYYY-MM-DD, the date of the (root) post
+#   text:  the tweet text, for a single tweet            } use one
+#   thread: a list of post texts, for a thread, in order } or the other
+#   url:   optional link to the tweet or thread on X
+#
+# Single tweet:
+#   - date: 2026-12-18
+#     text: |-
+#       what i've been prompting about this week:
+#       ...
+#     url: https://x.com/grin_io/status/1234567890
+#
+# Thread:
+#   - date: 2026-12-18
+#     thread:
+#       - |-
+#         first post ...
+#       - |-
+#         second post ...
+#     url: https://x.com/grin_io/status/1234567890
+#
+# While "entries" is empty the page shows a "first one lands Friday" note.
+entries:
+  - date: 2026-12-08
+    url: https://x.com/grin_io/status/2130296865577169317
+    thread:
+      - |-
+        what i've been prompting about this week:
+
+        - familystan (writing a separate thread on this)
+        - an app for managing attention
+        - censorship-resistant filesharing
+        - the history of Cambridge's underground hacker houses
+      - |-
+        technical rabbit holes:
+
+        - orchestrating 100 concurrent coding agents
+        - autonomous research swarms
+        - knowledge retrieval for AI agents
+        - burning a million LLM credits productively
+        - designing better filtering languages
+        - economic incentives for decentralized storage
+      - |-
+        philosophical and social rabbit holes:
+
+        - mappings between TPOT philosophical frameworks
+        - maps of consciousness
+        - mysticism across Abrahamic religions
+        - generative urbanism and structured emergence
+        - Hasidic communities transforming towns
+        - screen-free childhoods
+      - |-
+        other curiosities:
+
+        - LiDAR scans of Angkor Wat
+        - the Cambodia–Thailand war
+        - drone-based landmine detection
+        - the paradox of choice
+        - Cossacks insulting an Ottoman sultan
+        - Teller on magic
+        - coconut palms, hojicha, and rolled ice cream
